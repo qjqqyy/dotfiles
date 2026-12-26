@@ -46,6 +46,11 @@ if (( $+commands[doas] )); then
   alias sudo='doas'
 fi
 
+if (( $+commands[age] )); then
+  # I don't care bro, hack me
+  export AGE_PQC_WARNINGS=SILENCE_I_KNOW_ITS_NOT_SAFE
+fi
+
 TZ=${TZ:-Asia/Singapore}
 LC_COLLATE='C'
 LC_TIME=${LC_TIME:-en_GB.UTF-8}
